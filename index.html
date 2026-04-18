@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hushberry Co</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Hushberry Co</h2>
+  <nav>
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('shop')">Shop</a>
+    <a onclick="showPage('library')">My Library</a>
+    <a onclick="showPage('upload')">Share</a>
+  </nav>
+</header>
+
+<section id="home" class="active hero">
+  <h1>Hushberry Co</h1>
+  <p>Smart Starts Here</p>
+  <button onclick="showPage('shop')">Start Learning</button>
+</section>
+
+<section id="shop">
+  <h2>Shop Products</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Worksheets Pack</h3>
+      <p>Rs 500 / $3</p>
+      <button onclick="buy('Worksheets Pack')">Buy</button>
+    </div>
+    <div class="card">
+      <h3>Coloring Book</h3>
+      <p>Rs 300 / $2</p>
+      <button onclick="buy('Coloring Book')">Buy</button>
+    </div>
+  </div>
+</section>
+
+<section id="library">
+  <h2>My Learning Library</h2>
+  <p id="libraryText">No purchases yet</p>
+</section>
+
+<section id="upload">
+  <h2>Share Your Learning</h2>
+  <input type="file" onchange="upload(event)">
+  <p id="uploadMsg"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

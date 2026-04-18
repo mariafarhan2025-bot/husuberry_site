@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #fcfafd;
+  color: #5a4a7a;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: white;
+}
+
+a {
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+section {
+  display: none;
+  padding: 40px;
+  text-align: center;
+}
+
+.active {
+  display: block;
+}
+
+.hero {
+  background: #f5ecfa;
+  padding: 60px;
+}
+
+button {
+  background: linear-gradient(135deg,#b8a1d9,#f3c6d1);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: white;
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 20px;
+}
